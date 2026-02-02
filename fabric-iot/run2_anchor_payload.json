@@ -1,0 +1,7 @@
+{
+  "run": "run2",
+  "merkle_root": "500298c0f98d25165a99ae2f938be4b2a6c38df627563c8ec7d5b4250a52b614",
+  "tx_count": 3,
+  "fabric_block": "run2_block.json",
+  "timestamp": "2026-01-27T20:01:06.834Z"
+}

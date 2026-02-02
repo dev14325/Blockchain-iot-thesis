@@ -1,0 +1,23 @@
+{
+  "fabric_channel": "mychannel",
+  "run": "run2",
+  "block_number": 1024,
+  "transactions": [
+    {
+      "tx_id": "T1",
+      "device_id": "device101",
+      "data_hash": "a50b968d7d54cbedab9a963897db2d6743f8f6b9aa7ecb04fbc5188062362424"
+    },
+    {
+      "tx_id": "T2",
+      "device_id": "device102",
+      "data_hash": "f8a130ba85de41be014c181d3e6ec6a953d6c6400ae0f5a243b94142dcb29010"
+    },
+    {
+      "tx_id": "T3",
+      "device_id": "device103",
+      "data_hash": "e161f28ec0aef8d44e1483087b78ec234d888317010f7d5a62e2dfe9969d5273"
+    }
+  ],
+  "timestamp": "2026-01-27T20:01:06.834Z"
+}

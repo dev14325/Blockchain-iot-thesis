@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment / keys
+.env
+*.key
+*.pem
+
+# Solana
+.config/solana/
+**/thesis.json
+**/solana_anchor_log.json
+
+# Generated data
+runs/
+fabric-iot/anchor_payload.json
+
+# OS
+.DS_Store

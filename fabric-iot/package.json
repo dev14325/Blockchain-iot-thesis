@@ -1,0 +1,16 @@
+{
+  "name": "fabric-iot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fabric-network": "^2.2.20",
+    "fs": "^0.0.1-security"
+  }
+}
